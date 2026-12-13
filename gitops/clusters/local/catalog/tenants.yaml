@@ -17,18 +17,22 @@ tenants:
   services: []
   teamPath: gitops/teams/payments
 - applications:
-  - lifecycle: Active
+  - deletionRequest: eca8e0ad-4b15-4db0-b7a5-391ebb4c493a
+    lifecycle: Retiring
     name: xyz
     path: gitops/applications/xyz
   - databaseRef: xyz
-    lifecycle: Active
+    deletionRequest: eca8e0ad-4b15-4db0-b7a5-391ebb4c493a
+    lifecycle: Retiring
     name: xyz-api
     path: gitops/applications/xyz-api
   databases:
-  - lifecycle: Active
+  - deletionRequest: eca8e0ad-4b15-4db0-b7a5-391ebb4c493a
+    lifecycle: Retiring
     name: xyz
     path: gitops/databases/xyz
-  lifecycle: Active
+  deletionRequest: eca8e0ad-4b15-4db0-b7a5-391ebb4c493a
+  lifecycle: Retiring
   name: xyz
   owners:
   - xyz-owners
@@ -37,7 +41,8 @@ tenants:
     - xyz
     - xyz-api
     databaseRef: xyz
-    lifecycle: Active
+    deletionRequest: eca8e0ad-4b15-4db0-b7a5-391ebb4c493a
+    lifecycle: Retiring
     name: xyz
     ownsDatabase: true
     ownsTeam: true
