@@ -2,8 +2,8 @@ apiVersion: platform.steadystate.dev/v1alpha1
 kind: Application
 metadata:
   annotations:
-    argocd.argoproj.io/sync-options: Prune=false
     argocd.argoproj.io/sync-wave: "1"
+    steadystate.dev/deletion-request: 0b1c08ab-9b43-4f7c-b608-dbb7009f755b
   name: xyz-api
   namespace: team-xyz
 spec:
