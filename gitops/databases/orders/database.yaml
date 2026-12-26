@@ -16,3 +16,5 @@ spec:
     enabled: true
     schedule: "0 0 2 * * *"
     retention: 7d
+  recovery:
+    sourceServerName: orders-59583a22-7a1
